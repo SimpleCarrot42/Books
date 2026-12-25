@@ -2,9 +2,9 @@
 
 A small static website cataloging the books I've read.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-202020?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-202020?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-202020?style=flat-square&logo=javascript&logoColor=white)
 
 Books is a plain HTML, CSS, and JavaScript site that presents the books I have read as a cover grid. Each book links to a detail page with notes about the book, my opinion, and a recommendation. Visitors can like or dislike each book, and the counts are stored in the browser's `localStorage`. The interface text is in Czech.
 
